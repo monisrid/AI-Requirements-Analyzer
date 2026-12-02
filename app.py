@@ -1,13 +1,13 @@
 import streamlit as st
 from groq import Groq
 import os
-client = Groq(api_key=st.secrets["BA_API"])
+
 st.set_page_config(
     page_title="AI Requirements Analyzer",
     page_icon="📋",
     layout="wide"
 )
-
+client = Groq(api_key=st.secrets["BA_API"])
 st.title("AI-Powered Requirements Analyzer")
 
 st.write(
