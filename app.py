@@ -7,3 +7,20 @@ st.set_page_config(
     page_icon="📋",
     layout="wide"
 )
+
+st.title("AI-Powered Requirements Analyzer")
+
+st.write(
+    "Transform unstructured stakeholder feedback "
+    "into structured Business Analysis requirements."
+)
+
+st.divider()
+
+st.subheader("Enter Stakeholder Notes")
+
+stakeholder_notes = st.text_area(
+    "Paste your stakeholder feedback below:",
+    height=200,
+    placeholder="Example: 10-12 patients out of 40-50 do not show up daily..."
+)
