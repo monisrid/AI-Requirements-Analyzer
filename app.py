@@ -24,3 +24,12 @@ stakeholder_notes = st.text_area(
     height=200,
     placeholder="Example: 10-12 patients out of 40-50 do not show up daily..."
 )
+
+if st.button("Analyse Requirements"):
+
+    if stakeholder_notes.strip() == "":
+        st.warning("Please enter stakeholder notes first.")
+
+    else:
+        st.write("Stakeholder notes received!")
+        st.write(stakeholder_notes)
